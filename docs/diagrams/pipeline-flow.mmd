@@ -1,0 +1,8 @@
+flowchart LR
+    A["4-Class MRI Dataset<br/>NonDemented / VeryMild / Mild / Moderate"] --> B["Audit & Duplicate Clustering<br/>SHA-256 + 64-bit dHash (src/data/audit.py)"]
+    B --> C["Leak-Safe Stratified Group Split<br/>Cluster-locked Train / Val / Test (src/data/splits.py)"]
+    C --> D["Step-Through Notebooks 01-03<br/>Tensor Contracts & Activation Inspection"]
+    C --> E["Model Training & Evaluation<br/>Macro F1, Confusion Matrix, Stage Errors (src/eval/trainer.py)"]
+    E --> F["Step-Through Notebooks 04-05<br/>Training Curves & Grad-CAM Analysis"]
+    E --> G["Exports & Checkpoints<br/>outputs/checkpoints, reports, exports"]
+    G --> H["Interactive Distill Explainer<br/>Browser Stage Stepper & Grad-CAM Playground"]

@@ -1,0 +1,46 @@
+flowchart LR
+    subgraph Root["alzheimer-mri-explainer/"]
+        CFG["configs/config.yaml"]
+        subgraph SRC["src/"]
+            U["utils/<br/>seed.py, io.py"]
+            D["data/<br/>synthetic_demo.py, audit.py,<br/>splits.py, dataset.py"]
+            M["models/<br/>baseline_cnn.py, transfer_model.py,<br/>tensor_inspector.py"]
+            E["eval/<br/>metrics.py, gradcam.py, trainer.py"]
+        end
+        subgraph NB["notebooks/"]
+            N1["01_data_audit_and_splits.ipynb"]
+            N2["02_preprocessing_and_tensors.ipynb"]
+            N3["03_module_by_module_forward.ipynb"]
+            N4["04_training_and_regularization.ipynb"]
+            N5["05_evaluation_and_gradcam.ipynb"]
+        end
+        subgraph APP["explainer_app/"]
+            A1["app.py (FastAPI)"]
+            A2["components/<br/>stage_explorer.py, probability_panel.py, gradcam_view.py"]
+            A3["static/<br/>style.css, explainer.js"]
+        end
+        subgraph OUT["outputs/"]
+            O1["checkpoints/"]
+            O2["reports/"]
+            O3["exports/"]
+        end
+    end
+
+    CFG --> D
+    CFG --> E
+    U --> D
+    U --> M
+    U --> E
+    D --> M
+    D --> E
+    M --> E
+    D --> NB
+    M --> NB
+    E --> NB
+    E --> OUT
+    M --> A2
+    E --> A2
+    D --> A2
+    A2 --> A1
+    A3 --> A1
+    OUT --> A1

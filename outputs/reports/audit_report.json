@@ -1,0 +1,43 @@
+{
+  "dataset_dir": "C:\\Users\\praty\\Downloads\\Ml\\alzheimer-mri-explainer\\data\\raw",
+  "total_files_on_disk": 44000,
+  "on_disk_class_counts": {
+    "NonDemented": 12800,
+    "VeryMildDemented": 11200,
+    "MildDemented": 10000,
+    "ModerateDemented": 10000
+  },
+  "max_samples_per_class": 400,
+  "total_images": 1600,
+  "corrupt_file_count": 0,
+  "corrupt_files": [],
+  "class_counts": {
+    "NonDemented": 400,
+    "VeryMildDemented": 400,
+    "MildDemented": 400,
+    "ModerateDemented": 400
+  },
+  "mode_distribution": {
+    "RGB": 1229,
+    "L": 371
+  },
+  "resolution_distribution": {
+    "176x208": 225,
+    "180x180": 221,
+    "200x190": 1154
+  },
+  "pixel_stats": {
+    "global_min": 0.0,
+    "global_max": 255.0,
+    "mean_of_means": 74.04532353520393,
+    "mean_of_stds": 78.78201244592667
+  },
+  "duplicate_audit": {
+    "dhash_hamming_threshold": 4,
+    "unique_sha256_count": 1598,
+    "exact_duplicate_extra_copies": 2,
+    "total_clusters": 214,
+    "clusters_with_duplicates": 119,
+    "images_in_duplicate_clusters": 1505
+  }
+}

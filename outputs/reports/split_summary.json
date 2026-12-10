@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "requested_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "total_images": 1600,
+  "per_split": {
+    "train": {
+      "total": 870,
+      "clusters": 116,
+      "by_class": {
+        "VeryMildDemented": 232,
+        "MildDemented": 220,
+        "ModerateDemented": 216,
+        "NonDemented": 202
+      }
+    },
+    "val": {
+      "total": 252,
+      "clusters": 61,
+      "by_class": {
+        "NonDemented": 68,
+        "MildDemented": 67,
+        "VeryMildDemented": 60,
+        "ModerateDemented": 57
+      }
+    },
+    "test": {
+      "total": 478,
+      "clusters": 37,
+      "by_class": {
+        "NonDemented": 130,
+        "ModerateDemented": 127,
+        "MildDemented": 113,
+        "VeryMildDemented": 108
+      }
+    }
+  },
+  "leakage_checks": {
+    "path_overlap": 0,
+    "sha256_overlap": 0,
+    "group_id_overlap": 0,
+    "verified_leak_free": true
+  }
+}

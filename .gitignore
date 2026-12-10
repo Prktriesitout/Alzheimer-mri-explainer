@@ -1,0 +1,21 @@
+# Raw dataset and generated demo dataset (anchored to repo root so src/data/ is tracked)
+/data/
+/outputs/demo_dataset/
+
+# Large checkpoints and generated split CSV
+/outputs/checkpoints/
+/outputs/reports/splits.csv
+
+# Python / Jupyter / Pytest caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & OS files
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db

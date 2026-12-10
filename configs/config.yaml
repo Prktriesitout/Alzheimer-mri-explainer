@@ -1,0 +1,40 @@
+# Configuration for Alzheimer's 4-Class MRI Explainer & Step-Through Pipeline
+classes:
+  - NonDemented
+  - VeryMildDemented
+  - MildDemented
+  - ModerateDemented
+
+data:
+  dataset_dir: "data/raw"
+  demo_dataset_dir: "outputs/demo_dataset"
+  use_demo_if_missing: true
+  demo_samples_per_class: 20
+  max_samples_per_class: 400 # Set to null to audit/train on all 44,000 images; 400/class = 1,600 for fast CPU runs
+  image_size: 128
+  channels: 3
+  normalization: "zscore" # Options: zscore | minmax | imagenet
+  dhash_hamming_threshold: 4
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+model:
+  arch: "baseline_cnn" # Options: baseline_cnn | resnet18 | efficientnet_b0
+  num_classes: 4
+  dropout: 0.3
+  pretrained: false
+
+training:
+  seed: 42
+  batch_size: 32
+  epochs: 3
+  lr: 0.001
+  weight_decay: 0.0001
+  num_workers: 0
+
+outputs:
+  checkpoints: "outputs/checkpoints"
+  reports: "outputs/reports"
+  exports: "outputs/exports"

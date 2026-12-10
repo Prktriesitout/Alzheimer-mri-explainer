@@ -1,0 +1,7 @@
+flowchart TD
+    I["Input MRI Slice<br/>(B x 3 x 128 x 128, normalized)"] --> S1["Stage 1: Initial Stem<br/>Conv(3->32) + BN + ReLU + MaxPool<br/>(B x 32 x 64 x 64)"]
+    S1 --> S2["Stage 2: Early Feature Block<br/>Conv(32->64) + BN + ReLU + MaxPool<br/>(B x 64 x 32 x 32)"]
+    S2 --> S3["Stage 3: Mid Structural Block<br/>Conv(64->128) + BN + ReLU + MaxPool<br/>(B x 128 x 16 x 16)"]
+    S3 --> S4["Stage 4: Deep Semantic Block + Grad-CAM Hook<br/>Conv(128->256) + BN + ReLU<br/>(B x 256 x 16 x 16)"]
+    S4 --> P["Global Average Pooling<br/>AdaptiveAvgPool2d(1)<br/>(B x 256 x 1 x 1)"]
+    P --> H["Classification Head<br/>Flatten -> Dropout(0.3) -> Linear(256->4)<br/>4 Logits -> Softmax Probabilities"]

@@ -1,0 +1,445 @@
+{
+  "image_size": 128,
+  "channels": 3,
+  "normalization": "zscore",
+  "classes": [
+    "NonDemented",
+    "VeryMildDemented",
+    "MildDemented",
+    "ModerateDemented"
+  ],
+  "samples": [
+    {
+      "sample_id": "nondemented_0",
+      "true_class": "NonDemented",
+      "true_index": 0,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/nondemented_0.jpg",
+      "gradcam_rel_path": "gradcam/nondemented_0_gradcam.png",
+      "predicted_class": "NonDemented",
+      "predicted_index": 0,
+      "confidence": 0.5729798078536987,
+      "probabilities": {
+        "NonDemented": 0.5729798078536987,
+        "VeryMildDemented": 0.2866709530353546,
+        "MildDemented": 0.04868653789162636,
+        "ModerateDemented": 0.09166272729635239
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "nondemented_1",
+      "true_class": "NonDemented",
+      "true_index": 0,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/nondemented_1.jpg",
+      "gradcam_rel_path": "gradcam/nondemented_1_gradcam.png",
+      "predicted_class": "NonDemented",
+      "predicted_index": 0,
+      "confidence": 0.6225686073303223,
+      "probabilities": {
+        "NonDemented": 0.6225686073303223,
+        "VeryMildDemented": 0.2642829716205597,
+        "MildDemented": 0.03782171010971069,
+        "ModerateDemented": 0.07532671093940735
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "verymilddemented_0",
+      "true_class": "VeryMildDemented",
+      "true_index": 1,
+      "split": "test",
+      "group_id": "grp_00075",
+      "image_rel_path": "samples/verymilddemented_0.jpg",
+      "gradcam_rel_path": "gradcam/verymilddemented_0_gradcam.png",
+      "predicted_class": "VeryMildDemented",
+      "predicted_index": 1,
+      "confidence": 0.29608964920043945,
+      "probabilities": {
+        "NonDemented": 0.251988023519516,
+        "VeryMildDemented": 0.29608964920043945,
+        "MildDemented": 0.19247034192085266,
+        "ModerateDemented": 0.2594519555568695
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "verymilddemented_1",
+      "true_class": "VeryMildDemented",
+      "true_index": 1,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/verymilddemented_1.jpg",
+      "gradcam_rel_path": "gradcam/verymilddemented_1_gradcam.png",
+      "predicted_class": "VeryMildDemented",
+      "predicted_index": 1,
+      "confidence": 0.3247036933898926,
+      "probabilities": {
+        "NonDemented": 0.29901328682899475,
+        "VeryMildDemented": 0.3247036933898926,
+        "MildDemented": 0.16638749837875366,
+        "ModerateDemented": 0.20989546179771423
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "milddemented_0",
+      "true_class": "MildDemented",
+      "true_index": 2,
+      "split": "test",
+      "group_id": "grp_00096",
+      "image_rel_path": "samples/milddemented_0.jpg",
+      "gradcam_rel_path": "gradcam/milddemented_0_gradcam.png",
+      "predicted_class": "VeryMildDemented",
+      "predicted_index": 1,
+      "confidence": 0.30830276012420654,
+      "probabilities": {
+        "NonDemented": 0.1834017038345337,
+        "VeryMildDemented": 0.30830276012420654,
+        "MildDemented": 0.25058692693710327,
+        "ModerateDemented": 0.2577086091041565
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "milddemented_1",
+      "true_class": "MildDemented",
+      "true_index": 2,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/milddemented_1.jpg",
+      "gradcam_rel_path": "gradcam/milddemented_1_gradcam.png",
+      "predicted_class": "VeryMildDemented",
+      "predicted_index": 1,
+      "confidence": 0.3322509229183197,
+      "probabilities": {
+        "NonDemented": 0.24433791637420654,
+        "VeryMildDemented": 0.3322509229183197,
+        "MildDemented": 0.195619598031044,
+        "ModerateDemented": 0.22779156267642975
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "moderatedemented_0",
+      "true_class": "ModerateDemented",
+      "true_index": 3,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/moderatedemented_0.jpg",
+      "gradcam_rel_path": "gradcam/moderatedemented_0_gradcam.png",
+      "predicted_class": "NonDemented",
+      "predicted_index": 0,
+      "confidence": 0.3320122957229614,
+      "probabilities": {
+        "NonDemented": 0.3320122957229614,
+        "VeryMildDemented": 0.3207033574581146,
+        "MildDemented": 0.1395578384399414,
+        "ModerateDemented": 0.20772643387317657
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "sample_id": "moderatedemented_1",
+      "true_class": "ModerateDemented",
+      "true_index": 3,
+      "split": "test",
+      "group_id": "grp_00001",
+      "image_rel_path": "samples/moderatedemented_1.jpg",
+      "gradcam_rel_path": "gradcam/moderatedemented_1_gradcam.png",
+      "predicted_class": "VeryMildDemented",
+      "predicted_index": 1,
+      "confidence": 0.31789350509643555,
+      "probabilities": {
+        "NonDemented": 0.2929880917072296,
+        "VeryMildDemented": 0.31789350509643555,
+        "MildDemented": 0.1553640067577362,
+        "ModerateDemented": 0.23375439643859863
+      },
+      "stage_shapes": {
+        "stage1_stem": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "stage2_early": [
+          1,
+          64,
+          32,
+          32
+        ],
+        "stage3_mid": [
+          1,
+          128,
+          16,
+          16
+        ],
+        "stage4_deep": [
+          1,
+          256,
+          16,
+          16
+        ],
+        "pool": [
+          1,
+          256,
+          1,
+          1
+        ],
+        "classifier": [
+          1,
+          4
+        ]
+      }
+    }
+  ]
+}
